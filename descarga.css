@@ -1,0 +1,15 @@
+.progreso-texto {
+    display: block;
+    margin: 8px 0;
+    color: #cccccc;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+.progreso-completado {
+    color: #00ff66;
+}
+
+.progreso-error {
+    color: #ff4444;
+}

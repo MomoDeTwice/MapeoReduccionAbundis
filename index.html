@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./descarga.css"></head>
+<body>
+
+    <style>
+
+        *{ 
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: monospace;
+            background-color: #1e1e1e;
+            color: #ffffff;
+            display: flex;
+            height: 100vh;
+        }
+
+        main{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 5%;
+            width: 100%;
+        }
+
+        .terminal{
+            width: 100%;
+            height: 700px;
+            padding: 30px;
+            background-color: #2e2e2e;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+
+        h2{
+            margin-bottom: 20px;
+            margin-top: 20px;
+        }
+
+        h3{
+            margin-bottom: 20px;
+            margin-top: 20px;
+        }
+
+        p{
+            margin-bottom: 10px;
+            color: #cccccc;
+        }
+
+        .linea-comando{
+            display: flex;
+            align-items: center;
+            color: #cccccc;
+        }
+
+        .resaltado{
+            color: #ffffff;
+        }
+
+        .content{
+            width: 100%;
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        .input-line{
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        input[type="text"]{
+            width: 100%;
+            border: none;
+            background-color: transparent;
+            padding: 5px;
+            color: #ffffff;
+            font-family: monospace;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .salida {
+            width: 100%;
+        }
+
+
+    </style>
+    
+
+    <main>
+
+        <div class="terminal">
+            <div class="content">
+
+                <h3>Proyecto "Algoritmo similitud"</h3>
+                <p>Este proyecto tiene como objetivo automatizar la descarga de libros desde el sitio web Project Gutenberg.</p>
+                <p>Escribe <span class="resaltado">help</span> para ver los comandos disponibles.</p>
+
+                <div class="salida"></div>
+
+                <form id="terminal-form" class="input-line">
+
+                    <label for="user-input" class="prompt">user@ubuntu:<span class="path">~</span>$</label>
+
+                    <input
+                        type="text"
+                        id="linea-comando"
+                        autocomplete="off"
+                        autocapitalize="off"
+                        spellcheck="false"
+                        aria-label="Escribe un comando"
+                        autofocus>
+
+                    <span class="cursor"></span>
+
+                </form>
+
+            </div>
+        </div>
+
+    </main>
+
+    <script type="module" src="script.js"></script>
+    <script type="module" src="./progreso.js"></script>
+</body>
+</html>

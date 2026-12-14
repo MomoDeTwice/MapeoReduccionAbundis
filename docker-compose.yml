@@ -1,0 +1,27 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: libros-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - libros_data:/app/Libros
+      - resultados_data:/app/Resultados
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: libros-frontend
+    ports:
+      - "5500:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  libros_data:
+  resultados_data:

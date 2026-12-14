@@ -1,0 +1,8 @@
+FROM nginx:alpine
+
+COPY index.html /usr/share/nginx/html/
+COPY script.js /usr/share/nginx/html/
+COPY progreso.js /usr/share/nginx/html/
+COPY descarga.css /usr/share/nginx/html/
+
+EXPOSE 80

@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+requests
+beautifulsoup4
+nltk
+pandas
+pyspark==4.0.1
